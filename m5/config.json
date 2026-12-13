@@ -1,0 +1,83 @@
+{
+  "exchange": "MOEX",
+  "interval": "5m",
+  "timezone": "Europe/Moscow",
+  "train": [
+    "2020-01-01",
+    "2023-12-31"
+  ],
+  "validation": [
+    "2024-01-01",
+    "2024-12-31"
+  ],
+  "reserved_from": "2025-01-01",
+  "roots": [
+    "BR",
+    "NG",
+    "Si",
+    "RI",
+    "Eu",
+    "GD",
+    "SV",
+    "SR",
+    "MX",
+    "CR",
+    "CNYRUBF",
+    "GZ",
+    "MM",
+    "VB",
+    "ED",
+    "SF"
+  ],
+  "initial_cost_bps_per_side": 1,
+  "ma": [
+    "SMA",
+    "EMA"
+  ],
+  "inclusive_ranges_start_end_step": {
+    "period": [
+      14,
+      300,
+      1
+    ],
+    "standard_deviations": [
+      2,
+      4.5,
+      0.1
+    ],
+    "slope_percent": [
+      0.5,
+      3,
+      0.5
+    ],
+    "sl_percent": [
+      0.1,
+      2,
+      0.1
+    ],
+    "tp_percent": [
+      0.1,
+      6,
+      0.1
+    ],
+    "sl_atr": [
+      0.5,
+      4,
+      0.5
+    ],
+    "tp_atr": [
+      0.5,
+      12,
+      0.5
+    ]
+  },
+  "slope_bars": 24,
+  "atr_period": 14,
+  "mean_target": true,
+  "baseline_no_stop": true,
+  "min_training_trades": 50,
+  "selected": 100,
+  "collision": "stop first",
+  "seed_required": false
+}
+

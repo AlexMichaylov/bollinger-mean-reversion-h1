@@ -1,0 +1,9 @@
+raw/
+cache/
+.env*
+__pycache__/
+full/
+*.parquet
+.ipynb_checkpoints/
+
+minute/
