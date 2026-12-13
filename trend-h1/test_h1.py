@@ -45,7 +45,8 @@ def batch(par,bars,ind,days,start,end,D,cost):
       bad=lo[i] if side==1 else h[i]
       good=h[i] if side==1 else lo[i]
       if mode==3:
-       if side*(bad-mid[b])<=0:price=mid[b]
+       if side*(o[i]-mid[b])<=0:price=o[i]
+       elif side*(bad-mid[b])<=0:price=mid[b]
       elif mode>0:
        if side*(o[i]-stop)<=0 or side*(o[i]-take)>=0:price=o[i]
        elif side*(bad-stop)<=0:price=stop
