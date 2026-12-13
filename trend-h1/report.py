@@ -40,7 +40,7 @@ body{background:#f1f5f8;color:#142e40;font:16px/1.5 Segoe UI,Arial;margin:auto;p
 for path,title in [(Path('strict'),'Фильтр от 0,5%'),(Path('.'),'Контрольная группа с нулевым порогом')]:
  h+='<h2>'+title+'</h2>'
  for file,label in [('oos','Проверка • 2025'),('train','Обучение • 2024'),('stress','Проверка • двойные расходы')]:
-  f=pd.read_csv(path/(file+'.csv'))
+  f=pd.read_csv(path/(file+('_marked' if file!='stress' else '')+'.csv'))
   h+='<b>'+label+'</b>'+table(f)
  h+='<details><summary>Результаты по бумагам за 2025 год</summary>'+table(pd.read_csv(path/'oos_assets.csv'))+'</details>'
  for j in range(4):
